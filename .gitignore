@@ -1,0 +1,16 @@
+# Regras do Backend (Java/Maven/IntelliJ)
+/backend/target/
+/backend/mvnw
+/backend/mvnw.cmd
+/backend/.idea/
+/backend/*.iml
+
+# Regras do Frontend (Node/Angular)
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.angular/
+/frontend/npm-debug.log*
+/frontend/.vscode/
+
+# Arquivos de Log Gerais
+*.log
